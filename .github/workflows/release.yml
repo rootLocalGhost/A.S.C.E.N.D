@@ -50,7 +50,7 @@ jobs:
         run: bun install
 
       - name: Build Tauri App & Create Release
-        uses: tauri-apps/tauri-action@v2
+        uses: tauri-apps/tauri-action@v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
